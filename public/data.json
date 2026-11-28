@@ -1,5 +1,15 @@
 [
   {
+    "id": 461654204,
+    "tag_name": "v16.5.0-rc.0",
+    "name": "v16.5.0-rc.0",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-11-28T16:13:00Z",
+    "body": "### Core Changes\n\n- [16.5] Enable turbopackMinifyBeforeChunking by default: #102520\n- [16.5] [upgrade] Register the CI upgrade secrets from next upgrade --ci: #102513\n- [16.5] [upgrade] Ask for the model and effort in next upgrade --ci: #102512\n- [16.5] [upgrade] Set up CI upgrades with next upgrade --ci: #102511\n- [16.5] [upgrade] Write handoff files for CI runs: #102510\n- [16.5] Mark @next/mcp as private: #102451\n\n### Misc Changes\n\n- [16.5] ci(trigger_release): print workflow inputs before the approval-gated job: #102529\n- [16.5] Use suite-specific names for externals-transitive fixture deps: #102479\n- Restore canary version 16.5.0-canary.67 after v16.5.0-preview.0 preview release\n\n### Credits \n\nHuge thanks to @sokra, @lukesandberg, @devjiwonchoi, and @mischnic for helping!"
+  },
+  {
     "id": 461148859,
     "tag_name": "v16.5.0-canary.71",
     "name": "v16.5.0-canary.71",
