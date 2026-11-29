@@ -10,6 +10,16 @@
     "body": "### Core Changes\n\n- [16.5] Enable turbopackMinifyBeforeChunking by default: #102520\n- [16.5] [upgrade] Register the CI upgrade secrets from next upgrade --ci: #102513\n- [16.5] [upgrade] Ask for the model and effort in next upgrade --ci: #102512\n- [16.5] [upgrade] Set up CI upgrades with next upgrade --ci: #102511\n- [16.5] [upgrade] Write handoff files for CI runs: #102510\n- [16.5] Mark @next/mcp as private: #102451\n\n### Misc Changes\n\n- [16.5] ci(trigger_release): print workflow inputs before the approval-gated job: #102529\n- [16.5] Use suite-specific names for externals-transitive fixture deps: #102479\n- Restore canary version 16.5.0-canary.67 after v16.5.0-preview.0 preview release\n\n### Credits \n\nHuge thanks to @sokra, @lukesandberg, @devjiwonchoi, and @mischnic for helping!"
   },
   {
+    "id": 461929195,
+    "tag_name": "v16.5.0-canary.72",
+    "name": "v16.5.0-canary.72",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.72",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-11-28T23:44:24Z",
+    "body": "### Core Changes\n\n- [upgrade] Show a * for each character of a pasted secret: #102528\n- [upgrade] Support a Claude subscription in next upgrade --ci: #102521\n- [upgrade] Support Vercel AI Gateway keys in next upgrade --ci: #102515\n- [CC] Allow scheduling sequential tasks via MessagePort.postMessage: #102462\n- [CC] Allow scheduling sequential tasks via setImmediate: #102505\n- Enable turbopackMinifyBeforeChunking by default: #102377\n\n### Credits \n\nHuge thanks to @devjiwonchoi, @lubieowoce, and @lukesandberg for helping!"
+  },
+  {
     "id": 461148859,
     "tag_name": "v16.5.0-canary.71",
     "name": "v16.5.0-canary.71",
