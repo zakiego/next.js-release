@@ -1,5 +1,15 @@
 [
   {
+    "id": 463310849,
+    "tag_name": "v16.5.0-canary.74",
+    "name": "v16.5.0-canary.74",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.74",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-11-30T12:29:39Z",
+    "body": "### Core Changes\n\n- Improve Go route validation diagnostics: #102579\n- Go routes: compile all route.go handlers into one binary for production builds: #101985\n\n### Misc Changes\n\n- Use preload instead of deprecated priority in create-next-app templates: #102403\n\n### Credits \n\nHuge thanks to @timneutkens and @icyJoseph for helping!"
+  },
+  {
     "id": 462741959,
     "tag_name": "v16.5.0-canary.73",
     "name": "v16.5.0-canary.73",
