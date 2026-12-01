@@ -1,5 +1,25 @@
 [
   {
+    "id": 463856449,
+    "tag_name": "v16.5.0-rc.1",
+    "name": "v16.5.0-rc.1",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.1",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-11-30T20:50:33Z",
+    "body": "### Core Changes\n\n- [16.5] fix(next/image): Cap upstream image cache ages at 2^31 seconds (#102517): #102588\n- [16.5] Keep immutable static assets with output: standalone when an adapter is configured: #102585\n\n### Misc Changes\n\n- [16.5] test: skip @next/mcp e2e in deploy mode: #102538\n- [16.5] test: mock the canary lookup in the agent upgrade reuse test: #102562\n\n### Credits \n\nHuge thanks to @mischnic and @sokra for helping!"
+  },
+  {
+    "id": 463618069,
+    "tag_name": "v16.5.0-canary.75",
+    "name": "v16.5.0-canary.75",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.75",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-11-30T16:40:06Z",
+    "body": "### Core Changes\n\n- fix(next/image): Cap upstream image cache ages at 2^31 seconds: #102517\n- Keep immutable static assets with output: standalone when an adapter is configured: #100674\n\n### Misc Changes\n\n- Fix static Go route rewrites in adapter deployments: #102589\n- test: keep custom-bots oversized pattern beyond adapter limit: #102574\n- docs: clarify Activity cleanup and hidden state: #102504\n\n### Credits \n\nHuge thanks to @timneutkens, @sokra, @aurorascharff, @styfle, and @vjeux for helping!"
+  },
+  {
     "id": 463310849,
     "tag_name": "v16.5.0-canary.74",
     "name": "v16.5.0-canary.74",
