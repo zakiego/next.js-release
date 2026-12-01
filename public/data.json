@@ -1,5 +1,15 @@
 [
   {
+    "id": 465417269,
+    "tag_name": "v16.5.0-rc.4",
+    "name": "v16.5.0-rc.4",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.4",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-01T21:18:19Z",
+    "body": "### Core Changes\r\n\r\n- [16.5] turbopack: document chunking defaults as minified sizes: #102558\r\n- [16.5] [image-optimizer] Update @next/safe-image-optimization to 0.0.5 (#102616): #102622\r\n- [16.5] Backport route.go and Switchyard direct routing: #102610\r\n- [16.5] chore(deps): bump sharp@0.35.6 (#102598): #102604\r\n\r\n### Example Changes\r\n\r\n- [16.5] docs: backport docs changes from canary: #102653\r\n\r\n### Misc Changes\r\n\r\n- [16.5] Handle npm's 409 'previously staged' error in publish-release retries: #102666\r\n- [backport] ci: pin cargo-binstall version in setup-rust (#102639): #102648\r\n- [16.5] test: keep custom-bots oversized pattern beyond adapter limit (#102574): #102592\r\n\r\n### Credits \r\n\r\nHuge thanks to @icyJoseph, @sokra, @jamiboym, @bgw, @styfle, and @lukesandberg for helping!"
+  },
+  {
     "id": 463856449,
     "tag_name": "v16.5.0-rc.1",
     "name": "v16.5.0-rc.1",
