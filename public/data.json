@@ -1,5 +1,15 @@
 [
   {
+    "id": 467027944,
+    "tag_name": "v16.6.0-canary.1",
+    "name": "v16.6.0-canary.1",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.1",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-03T00:00:55Z",
+    "body": "### Core Changes\n\n- Return 405 for Fetch-forbidden Route Handler methods: #102709\n\n### Misc Changes\n\n- docs: parallel routes named slots require default.js (v16): #102570\n- Turbopack: read package.json main and alias fields through typed projections: #100980\n- Turbopack: track named bindings and evaluation across fragments: #100897\n- Show source frames for Go route compiler errors: #102720\n- Invalidate Turbopack loader output when directory entries change: #101972\n- Process Turbopack rule-selected JS and TS modules like .js and .ts files: #102024\n- Fix Turbopack recovery after creating a missing Sass partial: #101971\n\n### Credits \n\nHuge thanks to @icyJoseph, @lukesandberg, @jimmyhmiller, and @timneutkens for helping!"
+  },
+  {
     "id": 466389898,
     "tag_name": "v16.6.0-canary.0",
     "name": "v16.6.0-canary.0",
