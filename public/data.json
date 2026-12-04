@@ -1,5 +1,15 @@
 [
   {
+    "id": 468481821,
+    "tag_name": "v16.6.0-canary.2",
+    "name": "v16.6.0-canary.2",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.2",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-03T23:51:43Z",
+    "body": "### Core Changes\n\n- dev: skip source map URLs for server-side React fake functions: #101522\n- docs: add file uploads and file serving to backend-for-frontend guide: #100362\n- Ship the bundled docs as Markdown, not the website's MDX: #102509\n- Let Go route Vary override Proxy's Vary: #102603\n- fix(dev): serialize route watcher scans: #102735\n\n### Misc Changes\n\n- docs: explain case-insensitive source matching: #102779\n- Keep Node.js assets out of Go proxy adapter output: #102806\n- Use emitted source map URLs in the dev validation worker: #102762\n- Run Go route and proxy tests on Vercel deployments: #102602\n- Turbopack: pass source maps between webpack loader rules: #101159\n- docs: note that useOffline treats browser-blocked requests as offline: #102741\n- Experiment: surface forwarded browser warnings in development: #102785\n- Add getOptions full support for webpack loaders: #100541\n- Remove the generator lookup from Next.js agent rules: #102780\n- turbo-tasks-fs: retry on EMFILE/ENFILE (too many open files): #101799\n- Turbopack: rewrite CSS url() matched by a `type: 'asset'` rule: #102635\n- turbo-tasks-backend: inflate large dependency sets before invalidation lookups: #102306\n- next-core: read tsconfig compiler options through one typed projection: #100981\n- test: poll failed deploy build logs until the build failure is reported: #102718\n- Turbopack: rewrite url() references inside CSS image-set(): #102636\n- docs: clarify that cross-deploy reuse applies to every use cache function: #102754\n- docs: describe use cache keys and persistence across deploys in 16.5: #102726\n- docs: recommend plain anchors for Route Handlers and downloads: #102390\n\n### Credits \n\nHuge thanks to @aurorascharff, @timneutkens, @lukesandberg, @sokra, @deveshasawa28, @jimmyhmiller, and @icyJoseph for helping!"
+  },
+  {
     "id": 467027944,
     "tag_name": "v16.6.0-canary.1",
     "name": "v16.6.0-canary.1",
