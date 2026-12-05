@@ -1,5 +1,15 @@
 [
   {
+    "id": 469826179,
+    "tag_name": "v16.6.0-canary.4",
+    "name": "v16.6.0-canary.4",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-04T23:43:34Z",
+    "body": "### Core Changes\n\n- Show a migration error for legacy Go proxy SDK imports: #102837\n- next-code-frame: basic Go syntax highlighting: #102859\n- Don't report lazy import activations as changes in dev: #102369\n- Run unit tests on Node.js 24: #100560\n\n### Misc Changes\n\n- Keep the prewarmed Storm starter for Rust source edits: #102847\n- [turbopack] Shrink ValueToStringify futures by dropping async-fn envelopes: #94215\n- create-next-app: recognize --no-linter in the assumed defaults summary: #102844\n- Add Storm test runner configuration and Dockerfile-backed VCR image: #102677\n- docs: fix duplicate Next Steps heading in the background jobs guide: #102842\n\n### Credits \n\nHuge thanks to @timneutkens, @lukesandberg, @jimmyhmiller, @sokra, @icyJoseph, and @schrockn for helping!"
+  },
+  {
     "id": 469163035,
     "tag_name": "v16.6.0-canary.3",
     "name": "v16.6.0-canary.3",
