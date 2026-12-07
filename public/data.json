@@ -1,5 +1,15 @@
 [
   {
+    "id": 471620880,
+    "tag_name": "v16.6.0-canary.6",
+    "name": "v16.6.0-canary.6",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-06T23:43:43Z",
+    "body": "### Core Changes\n\n- Explain missing default exports in metadata image routes: #102835\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!"
+  },
+  {
     "id": 470731320,
     "tag_name": "v16.6.0-canary.5",
     "name": "v16.6.0-canary.5",
