@@ -1,5 +1,35 @@
 [
   {
+    "id": 473014662,
+    "tag_name": "v16.6.0-canary.9",
+    "name": "v16.6.0-canary.9",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-07T23:48:45Z",
+    "body": "### Core Changes\n\n- Retire experimental.cachedNavigations: #103017\n- Accept bundler-specific config in Request Insights dev server discovery: #103007\n- Avoid another next/image preload for an already-loaded candidate: #102874\n\n### Misc Changes\n\n- [turbopack] Shrink SourceMaps::try_map_async futures: #102922\n- turbo-tasks: move cold generic failure paths out of line to reduce binary size: #103011\n- docs: document experimental.turbopackSeedCacheFromWorktree: #102869\n- Humanize the Request Insights diagnostics guide: #102801\n\n### Credits \n\nHuge thanks to @lukesandberg, @kassens, @wbinnssmith, and @aurorascharff for helping!"
+  },
+  {
+    "id": 472615109,
+    "tag_name": "v16.6.0-canary.8",
+    "name": "v16.6.0-canary.8",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-07T17:24:49Z",
+    "body": "### Misc Changes\n\n- docs: Inspect React components with agent-browser: #102990\n- evals: Accept the per-link prefetch alias in the project eval: #102993\n- Revert \"Turbopack: tree-shake imports re-exported through local export lists\" (#102777, #102776): #102989\n\n### Credits \n\nHuge thanks to @aurorascharff and @mischnic for helping!"
+  },
+  {
+    "id": 472507626,
+    "tag_name": "v16.6.0-canary.7",
+    "name": "v16.6.0-canary.7",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-07T16:04:17Z",
+    "body": "### Core Changes\n\n- Enable lazy dynamic imports by default in development: #102863\n- Keep HMR working when a page reconnects before its old socket closes: #102853\n- Fix --debug-build-paths for dynamic segments on Windows: #102941\n- Avoid unused route handler imports in generated validators: #100045\n- docs: add an API reference page for next/dynamic: #102647\n- Add preload() to next/dynamic components: #102571\n- fix: include deployment ID on Server Action responses: #102634\n\n### Misc Changes\n\n- Set the Turbopack ECMAScript runtime package license to MIT: #102984\n- Fix webpack loader worker pool splitting introduced in #100541: #102985\n- Delete release branches after LTS promotion: #102834\n- docs: link React guidance on preserving form values after an action: #102975\n- Split OpenTelemetry integration tests for parallel execution: #102976\n- test(native-route-go): gate diagnostics on Turbopack: #102222\n- Match the Storm runner timeout to CI: #102972\n- docs: cover stylesheets and fonts in the FOUC guide: #102843\n- docs: add instrumentationInject config reference: #102746\n- Fix false negatives in the font and request metadata evals: #102865\n- docs: add next-i18next to internationalization guides: #94744\n- chore(ci): warm the Go build cache for tests that compile native routes: #101882\n- Turbopack: separate chunk item and standalone ecmascript minify options: #101508\n- turbopack-dev-server: avoid storing the request future twice: #102920\n- turbo-tasks: avoid storing futures twice in run_once wrappers: #102919\n- turbopack-ecmascript: make AnalyzeEcmascriptModuleResultBuilder::build synchronous: #102918\n- turbo-tasks-fs: avoid storing the wrapped future twice in concurrency_limited: #102917\n- turbo-tasks: deliver each compilation event exactly once: #95910\n\n### Credits \n\nHuge thanks to @timneutkens, @jimmyhmiller, @sokra, @aurorascharff, @icyJoseph, @adrai, and @lukesandberg for helping!"
+  },
+  {
     "id": 471620880,
     "tag_name": "v16.6.0-canary.6",
     "name": "v16.6.0-canary.6",
