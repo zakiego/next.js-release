@@ -1,5 +1,15 @@
 [
   {
+    "id": 474459494,
+    "tag_name": "v16.6.0-canary.10",
+    "name": "v16.6.0-canary.10",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-08T23:48:06Z",
+    "body": "### Core Changes\n\n- replace immediate queue with intrusive linked list: #103064\n- Omit sourcesContent from next-server runtime bundle source maps: #103079\n- Remove test-only HMR socket-close logs from dev hot reloaders: #103009\n- Don't drop server component changes made while there are compilation errors (Turbopack dev): #102852\n- Reload a stylesheet that was removed and added again while HMR updates were held (Turbopack dev): #102854\n- Name the third-party package in sync IO prerender errors: #102471\n- fix(next/image): Don't use minimumCacheTTL for a failed image revalidation: #102999\n- Clarify the unrendered segment diagnostic: #102986\n- Report segments hidden by browser-only rendering: #102983\n- Document PrerenderManifestRuntime fields: #102704\n- Turbopack cache seeding: only seed genuine git linked worktrees: #102882\n\n### Misc Changes\n\n- turbo-tasks-backend: encode task id edge sets as sorted LEB128 gaps: #103034\n- Turbopack: scope-hoist ESM module fragments: #102849\n- test(turbo-tasks): make test_waiting_tasks deterministic: #103066\n- Add Storm shared snapshot workflow and switch to bin CLI + storm-sdk: #103021\n- Turbopack: fold typeof constants to eliminate dead imports: #99282\n- docs: recommend io() for random values and timestamps in Caching guide: #103061\n- Route agent-generated bug reports to Next.js agent feedback: #102951\n- Turbopack: treat throw statements as early exits during analysis: #101052\n- Bump to swc 86: #103045\n- test: avoid version collision in agentic-upgrade-prompts test: #103031\n\n### Credits \n\nHuge thanks to @lukesandberg, @lubieowoce, @sokra, @jimmyhmiller, @mischnic, @aurorascharff, @schrockn, @icyJoseph, @33modeling, and @timneutkens for helping!"
+  },
+  {
     "id": 473014662,
     "tag_name": "v16.6.0-canary.9",
     "name": "v16.6.0-canary.9",
