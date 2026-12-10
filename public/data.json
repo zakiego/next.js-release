@@ -50,6 +50,16 @@
     "body": "### Core Changes\n\n- Enable lazy dynamic imports by default in development: #102863\n- Keep HMR working when a page reconnects before its old socket closes: #102853\n- Fix --debug-build-paths for dynamic segments on Windows: #102941\n- Avoid unused route handler imports in generated validators: #100045\n- docs: add an API reference page for next/dynamic: #102647\n- Add preload() to next/dynamic components: #102571\n- fix: include deployment ID on Server Action responses: #102634\n\n### Misc Changes\n\n- Set the Turbopack ECMAScript runtime package license to MIT: #102984\n- Fix webpack loader worker pool splitting introduced in #100541: #102985\n- Delete release branches after LTS promotion: #102834\n- docs: link React guidance on preserving form values after an action: #102975\n- Split OpenTelemetry integration tests for parallel execution: #102976\n- test(native-route-go): gate diagnostics on Turbopack: #102222\n- Match the Storm runner timeout to CI: #102972\n- docs: cover stylesheets and fonts in the FOUC guide: #102843\n- docs: add instrumentationInject config reference: #102746\n- Fix false negatives in the font and request metadata evals: #102865\n- docs: add next-i18next to internationalization guides: #94744\n- chore(ci): warm the Go build cache for tests that compile native routes: #101882\n- Turbopack: separate chunk item and standalone ecmascript minify options: #101508\n- turbopack-dev-server: avoid storing the request future twice: #102920\n- turbo-tasks: avoid storing futures twice in run_once wrappers: #102919\n- turbopack-ecmascript: make AnalyzeEcmascriptModuleResultBuilder::build synchronous: #102918\n- turbo-tasks-fs: avoid storing the wrapped future twice in concurrency_limited: #102917\n- turbo-tasks: deliver each compilation event exactly once: #95910\n\n### Credits \n\nHuge thanks to @timneutkens, @jimmyhmiller, @sokra, @aurorascharff, @icyJoseph, @adrai, and @lukesandberg for helping!"
   },
   {
+    "id": 476762254,
+    "tag_name": "v16.5.1",
+    "name": "",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-10T14:06:53Z",
+    "body": "> [!NOTE]\r\n> This release is backporting bug fixes. It does **not** include all pending features/changes on canary.\r\n\r\n### Core Changes\r\n\r\n- [16.5] docs: backport docs changes from canary (#102758)\r\n- [lts-active] Backport Go route diagnostics and proxy packaging fixes (#102831)\r\n- [lts-active] Backport docs fixes since v16.5.0 (#102833)\r\n- [lts-active] Fix node-file-trace dependency install on Ubuntu 26.04 (#102915)\r\n- [lts-active] Fix Go module verification for the bundled Next.js SDK (#102836)\r\n\r\n### Credits\r\n\r\nHuge thanks to @icyJoseph, @timneutkens, and @jamiboym for helping!"
+  },
+  {
     "id": 471620880,
     "tag_name": "v16.6.0-canary.6",
     "name": "v16.6.0-canary.6",
