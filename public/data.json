@@ -1,5 +1,15 @@
 [
   {
+    "id": 475951318,
+    "tag_name": "v16.6.0-canary.11",
+    "name": "v16.6.0-canary.11",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-09T23:44:44Z",
+    "body": "### Core Changes\n\n- docs: add <AgentsOnly> for guidance written for coding agents: #103132\n- Turbopack cache seeding: compare worktree paths by filesystem identity: #103032\n- Make every new segment a scroll target on navigation: #102084\n- Allow loopback IP origins in dev and explain blocked HMR connections: #102896\n- Fix Turbopack lazy dynamic imports owned by Pages Router _app: #103006\n- Don't announce a dev server that loses the lock, and name the process on a busy port: #101903\n- Fix DevTools badge cursor states: #103105\n- next/font: update capsize metrics so newer Google Fonts get fallback faces: #103024\n\n### Example Changes\n\n- examples(with-mux-video): Replace Mux Player with Video.js: #101248\n\n### Misc Changes\n\n- skills: ask before installing companion skills and disclose agent feedback: #103117\n- test/ci: fix canary failures in @next/third-parties, lazy-dynamic-imports, and Windows fnm install: #103124\n- Turbopack: report the runtime Next.js version in panic links: #103113\n- Parallelize long-running Turbopack integration tests: #103073\n- Move Storm runner to Ubuntu ARM64: #103115\n- docs: require route groups in revalidatePath page/layout patterns: #102982\n- docs: call out React Hooks lint rules newly enabled by eslint-config-next@16: #103107\n- docs: Turbopack rules `type`/`as`: #103098\n- Turbopack: always apply `as` rule: #103097\n- Turbopack: properly handle nested next/dynamic imports: #103033\n- Revert \"Process Turbopack rule-selected JS and TS modules like .js and .ts files\": #103096\n- Fix Storm shared snapshot workflow for public repo: #103074\n- docs: clarify Suspense fallbacks on prerendered routes: #103059\n- Turbopack: support turbopackAs and turbopackModuleType import attributes without turbopackLoader: #102363\n- turbo-tasks: narrow CellKey to 31 bits and group keyed cell ref edges: #103036\n- turbo-tasks-backend: encode cell ref edge sets grouped by task or by cell: #103035\n\n### Credits \n\nHuge thanks to @aurorascharff, @icyJoseph, @jimmyhmiller, @lukesandberg, @timneutkens, @acdlite, @sokra, @schrockn, @Yash-Tamboli, @javierarams, @mischnic, @aharelick, and @stevef24 for helping!"
+  },
+  {
     "id": 474459494,
     "tag_name": "v16.6.0-canary.10",
     "name": "v16.6.0-canary.10",
