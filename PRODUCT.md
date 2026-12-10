@@ -20,7 +20,7 @@ Every release since 2016 on one searchable page, grouped by minor line, with sta
 
 ## Operating Context
 
-A GitHub Actions workflow runs every hour, pulls releases through the GitHub API, and commits `public/data.json` when something new shipped. Each commit redeploys the site on Vercel (`next-js-release.vercel.app`).
+A GitHub Actions workflow runs once a day, pulls releases through the GitHub API, and commits `public/data.json` when something new shipped. Each commit redeploys the site on Vercel (`next-js-release.vercel.app`).
 
 ## Capabilities and Constraints
 

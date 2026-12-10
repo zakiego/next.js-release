@@ -13,7 +13,7 @@ export function SiteFooter() {
         >
           vercel/next.js releases
         </a>{" "}
-        on GitHub and refreshes every hour.{" "}
+        on GitHub and refreshes once a day.{" "}
         <a
           href={REPO_URL}
           className="font-medium text-foreground underline underline-offset-4"

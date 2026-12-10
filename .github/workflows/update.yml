@@ -1,9 +1,12 @@
 name: Update Release Data
 
 on:
+  # Once a day. Every data commit redeploys the site, and every deploy
+  # empties the ISR cache, so the release pages, notes API and OG images get
+  # written again as crawlers revisit them. Hourly runs pushed the free
+  # Vercel team to 75% of its ISR Writes quota (Dec 2026).
   schedule:
-    - cron: "0 * * * *" # every hour: new releases only
-    - cron: "30 3 * * *" # daily: full refresh, picks up edited and deleted releases
+    - cron: "30 3 * * *" # full refresh, picks up new, edited and deleted releases
   workflow_dispatch:
     inputs:
       full:
@@ -38,7 +41,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Fetch releases
-        run: bun run update-data ${{ (github.event.schedule == '30 3 * * *' || inputs.full) && '--full' || '' }}
+        run: bun run update-data ${{ (github.event_name == 'schedule' || inputs.full) && '--full' || '' }}
 
       - name: Check for changes
         id: changes

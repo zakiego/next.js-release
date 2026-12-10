@@ -4,7 +4,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    # The hourly data commits only touch public/data.json; the deploy
+    # The daily data commits only touch public/data.json; the deploy
     # build already covers those.
     paths-ignore:
       - public/data.json
