@@ -1,5 +1,5 @@
 // Fetches Next.js releases from GitHub and stores the fields the site uses in
-// public/data.json. Runs hourly from .github/workflows/update.yml.
+// public/data.json. Runs daily from .github/workflows/update.yml.
 import { Octokit } from "@octokit/rest";
 
 const DATA_PATH = "./public/data.json";
@@ -55,8 +55,8 @@ async function fetchPage(page: number) {
 }
 
 // A full refresh walks every page (about 40 requests), so edited notes on
-// old releases and deleted releases reach the site. The hourly run stops
-// at the first page it already knows; the workflow runs --full once a day.
+// old releases and deleted releases reach the site. Without it, the run stops
+// at the first page it already knows. The daily workflow always runs --full.
 const FULL = process.argv.includes("--full");
 
 // If a full walk comes back much smaller than what we have, GitHub most

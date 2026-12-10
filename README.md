@@ -13,6 +13,6 @@ bun run lint
 bun run update-data  # fetch new releases into public/data.json (needs OCTOKIT_TOKEN)
 ```
 
-A GitHub Actions workflow runs `update-data` every hour and commits `public/data.json` when a new release ships.
+A GitHub Actions workflow runs `update-data` once a day and commits `public/data.json` when a new release ships.
 
 Product and design decisions live in `PRODUCT.md` and `DESIGN.md`.

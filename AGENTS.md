@@ -36,7 +36,7 @@ There is no test suite. `bun run typecheck` and `bun run lint` must both pass be
 
 ```
 GitHub API (vercel/next.js releases)
-  -> src/lib/data.ts            (Bun script, run hourly by .github/workflows/update.yml)
+  -> src/lib/data.ts            (Bun script, run daily by .github/workflows/update.yml)
   -> public/data.json           (~5 MB, ~4,000 releases, committed by the bot)
   -> scripts/split-data.mjs     (runs before dev and build, validates with zod)
   -> generated/releases/        (index.json without notes + notes/<id>.md, gitignored)
