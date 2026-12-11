@@ -1,5 +1,25 @@
 [
   {
+    "id": 478185416,
+    "tag_name": "v16.6.0-canary.15",
+    "name": "v16.6.0-canary.15",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-11T13:30:02Z",
+    "body": "### Misc Changes\n\n- Skip already published or staged packages when retrying the release publish: #103213\n\n### Credits \n\nHuge thanks to @sokra for helping!"
+  },
+  {
+    "id": 477452327,
+    "tag_name": "v16.6.0-canary.12",
+    "name": "v16.6.0-canary.12",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-11T00:22:53Z",
+    "body": "### Core Changes\n\n- Use auto as default Turbopack plugin runtime strategy: #103150\n- Clarify ESLint guidance for Route Handlers that redirect off-site: #103171\n- Give Instant Insights entries their own request ID: #102274\n- Rename internal Open Graph image metadata field: #103176\n- Remove experimental.collapseAdapterRoutes flag: #102797\n- fix(standalone): do not copy *.nft.json trace files into standalone output: #102507\n- Support opengraph-video file convention in metadata api: #101761\n- Fix Turbopack worker thread Node.js version checks: #103144\n\n### Misc Changes\n\n- turbopack: talk to Node.js child processes over stdin instead of loopback TCP: #103155\n- docs: clarify when the create task dialog resets its form: #103191\n- turbopack: use plain_function for chunk item and resolve plugin trait accessors: #103190\n- turbopack: make AssetContext::resolve_asset a plain function instead of a task: #103179\n- turbo-tasks: add #[turbo_tasks::plain_function] for trait methods that run in the caller's task: #103188\n- docs: drop deprecated baseUrl from module path alias examples: #103177\n- Defer Turbopack source transforms until content reads: #103086\n- turbo-tasks: schedule invalidated tasks after propagating their dirty state: #103106\n- chore(docs): update `htmlLimitedBots` documentation: #103080\n- docs: explain Suspense fallbacks around static content: #103084\n- [turbopack] Fix standalone turbopack-core builds: #103149\n\n### Credits \n\nHuge thanks to @lukesandberg, @aurorascharff, @wbinnssmith, @mischnic, @Stanzilla, @icyJoseph, @huozhi, @sokra, and @styfle for helping!"
+  },
+  {
     "id": 475951318,
     "tag_name": "v16.6.0-canary.11",
     "name": "v16.6.0-canary.11",
