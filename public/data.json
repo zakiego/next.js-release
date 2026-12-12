@@ -1,5 +1,15 @@
 [
   {
+    "id": 478975015,
+    "tag_name": "v16.6.0-canary.16",
+    "name": "v16.6.0-canary.16",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-12T00:05:41Z",
+    "body": "### Core Changes\n\n- fix: default permanentRedirect to push in Server Actions: #103209\n- Refresh Pages Router data when a change arrives during navigation: #103077\n- Handle Pages Router HMR changes announced before hydration: #103078\n- Per-route prerender-manifest.json: #102670\n\n### Misc Changes\n\n- Turbopack: don't emit raw worker source files from SSR builds: #103072\n- Turbopack: narrow static namespace accesses in module fragments: #103118\n- test: stop Playwright traces on the shared context: #101751\n- docs: point staleTimes readers to stable Cache Components alternative: #103228\n- Turbopack: fix canary build after ChunkItem::ty became a plain function: #103225\n- Turbopack: create worker loaders late so self-spawning workers don't deadlock: #97956\n\n### Credits \n\nHuge thanks to @jimmyhmiller, @icyJoseph, @sokra, @mischnic, and @aurorascharff for helping!"
+  },
+  {
     "id": 478185416,
     "tag_name": "v16.6.0-canary.15",
     "name": "v16.6.0-canary.15",
