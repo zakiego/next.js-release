@@ -1,5 +1,15 @@
 [
   {
+    "id": 480903509,
+    "tag_name": "v16.6.0-canary.18",
+    "name": "v16.6.0-canary.18",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-13T23:48:08Z",
+    "body": "### Core Changes\n\n- [static-gen] Simplify export worker setup: #103282\n- Trace Jest test files and prewarm the Haste index in Storm: #103273\n\n### Misc Changes\n\n- turbo-tasks-backend: encode CellData ids as runs of (type, length): #103271\n\n### Credits \n\nHuge thanks to @timneutkens and @lukesandberg for helping!"
+  },
+  {
     "id": 479921145,
     "tag_name": "v16.6.0-canary.17",
     "name": "v16.6.0-canary.17",
