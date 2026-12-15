@@ -1,5 +1,45 @@
 [
   {
+    "id": 483102123,
+    "tag_name": "v16.6.0-canary.20",
+    "name": "v16.6.0-canary.20",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-15T12:23:22Z",
+    "body": "### Core Changes\n\n- Enable Node.js compile cache for next dev: #101802\n- Share next-server runtime bundles across bundlers: #103093\n\n### Misc Changes\n\n- Turbopack: represent the root directory as `/ROOT`: #103229\n- Declare unified dependency for remark-mdx: #103364\n- turbo-tasks: schedule output and collectible invalidations after dirty propagation: #103206\n- docs: clarify when Proxy matchers include subpaths: #103358\n- Update Rust nightly to 2026-12-13: #103298\n- Turbopack: re-run loaders when dependencies change during execution: #102970\n- test: keep the bot pattern above the Vercel adapter's 5,120-byte limit: #103342\n- docs: clarify VS Code server breakpoint binding and debugger ports: #103205\n- docs: note when GET Route Handlers prerender in the Cache Components migration guide: #103308\n\n### Credits \n\nHuge thanks to @sokra, @mischnic, @icyJoseph, @lukesandberg, and @huadeng408 for helping!"
+  },
+  {
+    "id": 483902787,
+    "tag_name": "v16.5.2",
+    "name": "v16.5.2",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-15T21:23:41Z",
+    "body": "This release contains security fixes for the following advisories:\n\n## High\n\n- [Platform credential disclosure via Server Action redirect chains in Next.js App Router](https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf)\n- [Unsafe distDir exposes private build artifacts and Server Action encryption keys](https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944)\n- [Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers](https://github.com/vercel/next.js/security/advisories/GHSA-88fg-wmqf-r2vf)\n- [Denial of service in Next.js Image Optimization via crafted TIFF image](https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28)\n- [Denial of service in self-hosted Next.js image optimization](https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832)\n\n## Moderate\n\n- [Cross-site scripting via cross-origin link prefetch in Next.js App Router](https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g)\n- [Authorization bypass in Next.js middleware (proxy) via duplicate query parameters](https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh)\n- [Turbopack font fetching trusts compromised certificate authorities](https://github.com/vercel/next.js/security/advisories/GHSA-ccxq-p9j9-rxm5)\n"
+  },
+  {
+    "id": 483902808,
+    "tag_name": "v15.5.31",
+    "name": "v15.5.31",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-15T21:23:41Z",
+    "body": "This release contains security fixes for the following advisories:\n\n## High\n\n- [Platform credential disclosure via Server Action redirect chains in Next.js App Router](https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf)\n- [Unsafe distDir exposes private build artifacts and Server Action encryption keys](https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944)\n- [Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers](https://github.com/vercel/next.js/security/advisories/GHSA-88fg-wmqf-r2vf)\n- [Denial of service in Next.js Image Optimization via crafted TIFF image](https://github.com/vercel/next.js/security/advisories/GHSA-8887-pcm3-cj28)\n- [Denial of service in self-hosted Next.js image optimization](https://github.com/vercel/next.js/security/advisories/GHSA-7v27-pfr2-q832)\n\n## Moderate\n\n- [Cross-site scripting via cross-origin link prefetch in Next.js App Router](https://github.com/vercel/next.js/security/advisories/GHSA-v7pf-f7p7-pj9g)\n- [Authorization bypass in Next.js middleware (proxy) via duplicate query parameters](https://github.com/vercel/next.js/security/advisories/GHSA-v3w4-h9c5-whmh)\n- [Turbopack font fetching trusts compromised certificate authorities](https://github.com/vercel/next.js/security/advisories/GHSA-ccxq-p9j9-rxm5)\n"
+  },
+  {
+    "id": 482438410,
+    "tag_name": "v16.6.0-canary.19",
+    "name": "v16.6.0-canary.19",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-14T23:50:20Z",
+    "body": "### Core Changes\n\n- Use TypeScript 7 for workspace builds and type checks: #103313\n- Remove the Prettier fallback and format the repository with oxfmt: #103310\n- Turbopack: hand worker threads to the request that created them: #103030\n- [mcp] get_errors: also return build and server errors without a browser: #102897\n- Run Next.js declaration emit, runtime bundling and docs conversion concurrently: #103311\n- Publish Switchyard binaries in @next/swc-* packages: #103287\n- Parse the cookies of a NextRequest when they are first read (-7.7% route handler CPU with 12 cookies): #101456\n- [perf] Defer unused config diagnostics at startup: #101206\n- [perf] Avoid loading test runner dependencies in the CLI: #101205\n- [perf] Yield before preloading server entries: #101204\n- [perf] Stream proxy responses with a reader loop: #101203\n- Keep the navigation testing lock out of app server output without the testing API: #101466\n\n### Example Changes\n\n- docs: remove dead Docker guide links: #103307\n\n### Misc Changes\n\n- Turbopack: track webpack loader resolution and out-of-root loaders: #103322\n- Use oxfmt by default without reformatting existing files: #103301\n- Turbopack: trace transitive modules for webpack and PostCSS build dependencies: #103315\n- Turbopack: resolve package-directory webpack loader build dependencies: #103245\n- docs(turbo-tasks-backend): add README and documentation comments: #103214\n- docs: add typedRoutes examples for query strings and helper functions: #103226\n- docs: add AI models guide: #103151\n- Add a Storm test concurrency skill: #103303\n\n### Credits \n\nHuge thanks to @timneutkens, @jimmyhmiller, @lukesandberg, @sokra, @aurorascharff, @icyJoseph, @t-mdo, @cramforce, @richarddd, and @Timer for helping!"
+  },
+  {
     "id": 480903509,
     "tag_name": "v16.6.0-canary.18",
     "name": "v16.6.0-canary.18",
