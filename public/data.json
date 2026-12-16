@@ -1,5 +1,25 @@
 [
   {
+    "id": 484687024,
+    "tag_name": "v16.6.0-canary.22",
+    "name": "v16.6.0-canary.22",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-16T12:00:00Z",
+    "body": "### Misc Changes\n\n- Docs: Address comments on turbopack migration docs: #103421\n- Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321\n- Docs: Add a migration guide for moving webpack config to turbopack: #103237\n- Run repeated-query-matchers duplicate-value cases in deploy mode: #103411\n- Turbopack: `require()` executed scope hoisted modules too early: #103070\n\n### Credits \n\nHuge thanks to @andrewimm, @jimmyhmiller, @lukesandberg, and @mischnic for helping!"
+  },
+  {
+    "id": 484024036,
+    "tag_name": "v16.6.0-canary.21",
+    "name": "v16.6.0-canary.21",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-15T23:51:10Z",
+    "body": "### Core Changes\n\n- Stop invalidating all Turbo tasks on next, @next/mcp, and @next/third-parties edits: #103403\n- Cache Next.js release code, bundled docs, and DevTools independently: #103404\n- Use Rspack native extractSourceMap instead of source-map-loader: #103402\n- fix(next/image): Validate PNG chunks before resizing with Sharp: #103395\n- fix(next/image): Limit PNG input dimensions before resizing with Sharp: #103394\n- fix(next/image): Sanitize EXIF before passing to Sharp: #103393\n- fix(next/image): Bypass TIFF image optimization: #103392\n- fix(segment-cache): keep prefetch requests on the current origin: #103391\n- fix(server): cancel response bodies for HEAD requests: #103390\n- Default `ImageResponse` to `resvg` instead of `sharp`: #103389\n- Reject a distDir that overlaps a served static root: #103388\n- Test every value of a repeated query key in Proxy matchers: #103387\n- Fix platform header leak in Server Action redirect chains: #103386\n- Add a pathname fallback to App Router route announcements: #103379\n- Trim per-route prerender manifests with the minimalModeOnly adapter capability: #102981\n- Explain the removal of next lint: #103370\n- Default experimental.reportSystemEnvInlining to \"warn\": #102587\n\n### Misc Changes\n\n- test: use toContainEqual for static-route validation matcher: #103410\n- Classify namespace member accesses and analyze this-usage of exports: #99717\n- Turbopack: skip serializing interning task cells: #103251\n- Turbopack: track cached CommonJS loader build dependencies: #103401\n- test: wait for ensure-static redbox errors: #103383\n- Turbopack: Only use bundled root certs when the Linux system store is empty: #103396\n- chore: Upgrade rustls-webpki: #103385\n- Stabilize Turbopack production tests under parallel load: #103309\n- Measure inline constants by rendered size: #98369\n- docs: document missing next dev options for source maps and Fast Refresh: #103372\n- CI: skip empty changed-test shards and pair native TypeScript config modes: #103305\n- Run 10 Turbopack production test files in parallel per CI shard: #103302\n- test: Refactor env-var-info test fixtures: #102356\n\n### Credits \n\nHuge thanks to @lukesandberg, @timneutkens, @jimmyhmiller, @jamiboym, @aurorascharff, @mischnic, @sokra, and @mohitkale for helping!"
+  },
+  {
     "id": 483102123,
     "tag_name": "v16.6.0-canary.20",
     "name": "v16.6.0-canary.20",
