@@ -1,5 +1,25 @@
 [
   {
+    "id": 485592009,
+    "tag_name": "v16.6.0-canary.24",
+    "name": "v16.6.0-canary.24",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-17T00:55:53Z",
+    "body": "### Misc Changes\n\n- Turbopack: don't select an evaluation fragment of an unsplit module: #103459\n- turbopack: share sourcesContent between minified and unminified source maps: #103448\n- Turbopack: support webpack loader emitFile with sources referencing output assets: #102800\n- turbopack: box the turbopackUse attributes in ReferenceType: #103447\n- Update Turbopack linktime dependencies: #103460\n- Target the rendered fallback in the after() dev validation test: #103446\n- Handle oxfmt ignore directives in ESLint and highlighted MDX examples: #103327\n- Ignore deployment exports on the global not-found entry: #101118\n\n### Credits \n\nHuge thanks to @lukesandberg, @jimmyhmiller, @lubieowoce, @aurorascharff, and @mischnic for helping!"
+  },
+  {
+    "id": 485228704,
+    "tag_name": "v16.6.0-canary.23",
+    "name": "v16.6.0-canary.23",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-16T18:57:03Z",
+    "body": "### Core Changes\n\n- Make @next/mcp public again and re-enable its deploy tests: #102467\n- Don't publish a Turbopack dev route removed while compiling: #103325\n- Ignore HMR changes and cleanup from replaced Turbopack change subscriptions: #103323\n- Don't run after() callbacks from dev background validation renders: #103440\n- Use Oxlint for repository JavaScript and TypeScript, keeping ESLint for MDX: #103427\n\n### Misc Changes\n\n- Use TypeScript 7 in create-next-app unless ESLint is enabled: #103445\n- Bump to swc 87: #103436\n- evals: Accept the existing shop frame while product details load: #103444\n- CI: reuse the pnpm store path lookup: #103441\n- Turbopack: convert worker snapshot tests to execution tests: #103437\n- Reuse the shared Next.js install for matching test fixtures: #103398\n- Expect native Go repeated-query tests to pass on Vercel: #103419\n\n### Credits \n\nHuge thanks to @sokra, @kassens, @jimmyhmiller, @mischnic, @aurorascharff, @timneutkens, and @lukesandberg for helping!"
+  },
+  {
     "id": 484687024,
     "tag_name": "v16.6.0-canary.22",
     "name": "v16.6.0-canary.22",
