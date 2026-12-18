@@ -1,5 +1,15 @@
 [
   {
+    "id": 487161324,
+    "tag_name": "v16.6.0-canary.25",
+    "name": "v16.6.0-canary.25",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-17T23:47:13Z",
+    "body": "### Core Changes\n\n- Link Turbopack migration guide from webpack config error: #103516\n- Strip query strings from webpack asset paths in NFT traces: #103515\n- Add deprecation warning when using webpack bundler: #103499\n- Cache Next.js release code, docs and DevTools independently: #103356\n- fix(next-codemod): keep compatible eslint during upgrade: #103496\n- Invalidate the next-swc native cache when Docker build inputs change: #103471\n- Use an array for LoaderTree parallel routes: #103192\n\n### Misc Changes\n\n- turbopack: shrink CodeGen from 64 to 32 bytes: #103525\n- Turbopack: keep a CSS Modules class named `__proto__` in the default object: #103518\n- Run webpack tests on canary and opt in with the Webpack PR label: #103514\n- Turbopack: preserve queries and fragments across folder, main, and exports resolution: #103320\n- Temporarily skip webpack-loader-emit-file under webpack: #103511\n- Remove @vercel/devlow-bench package and devlow CI jobs: #103501\n- Update agent instructions to use Storm when available: #103465\n- CI: Reuse canary-seeded Rust incremental state in Linux ARM64 PR builds: #103357\n- Create a draft GitHub release for stable releases: #103492\n- Honor pageExtensions priority for app special files: #101117\n- docs: describe route preservation as a heuristic instead of a 3-route limit: #103486\n- docs: clarify Route Handler request body limits: #103494\n- [test] Remove references to retired Next.js settings: #103400\n- Turbopack: emit RSC chunks for client reference proxies: #103127\n- Turbopack: sort the items of a batch group by ident: #103111\n- docs: fix --debug-build-paths guidance in error pages and clarify file paths: #103490\n- Turbopack: flatten transitive CSS Modules composes: #101156\n- Turbopack: report the async module of a module fragment: #103468\n- turbopack: cache merge candidate chunk group counts: #103469\n- turbopack: key chunk group availability and module batches by chunk group identity: #102850\n\n### Credits \n\nHuge thanks to @lukesandberg, @timneutkens, @jimmyhmiller, @aurorascharff, @sokra, @mischnic, and @icyJoseph for helping!"
+  },
+  {
     "id": 485592009,
     "tag_name": "v16.6.0-canary.24",
     "name": "v16.6.0-canary.24",
@@ -28,6 +38,16 @@
     "draft": false,
     "published_at": "2026-12-16T12:00:00Z",
     "body": "### Misc Changes\n\n- Docs: Address comments on turbopack migration docs: #103421\n- Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321\n- Docs: Add a migration guide for moving webpack config to turbopack: #103237\n- Run repeated-query-matchers duplicate-value cases in deploy mode: #103411\n- Turbopack: `require()` executed scope hoisted modules too early: #103070\n\n### Credits \n\nHuge thanks to @andrewimm, @jimmyhmiller, @lukesandberg, and @mischnic for helping!"
+  },
+  {
+    "id": 486440403,
+    "tag_name": "v16.5.3",
+    "name": "v16.5.3",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+    "prerelease": false,
+    "draft": false,
+    "published_at": "2026-12-17T14:03:24Z",
+    "body": "> [!NOTE]\r\n> This release is backporting bug fixes. It does **not** include all pending features/changes on canary.\r\n\r\n### Core Changes\r\n\r\n- [lts-active] Make @next/mcp public again and re-enable its deploy tests (#103456)\r\n\r\n### Documentation Changes\r\n\r\n- [lts-active] Docs: Turbopack migration guide for webpack config (#103422)\r\n\r\n### Misc Changes\r\n\r\n- [lts-active] Run repeated-query-matchers duplicate-value cases in deploy mode (#103415)\r\n\r\n### Credits\r\n\r\nHuge thanks to @sokra, @andrewimm, and @jamiboym for helping!\r\n"
   },
   {
     "id": 484024036,
