@@ -1,5 +1,15 @@
 [
   {
+    "id": 488586868,
+    "tag_name": "v16.6.0-canary.26",
+    "name": "v16.6.0-canary.26",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-18T23:42:10Z",
+    "body": "### Core Changes\n\n- Move precompiled, test-unit, and native-ts config tests to Vercel CI: #103591\n- Isolate Go test inputs and synchronize flaky Turbopack tests: #103560\n- Move lint jobs and typechecking to Vercel CI: #103565\n- dev: log wall-clock timestamps in the development log file: #103569\n- Fix custom 500 adapter output in compile mode: #103575\n- Use the project’s package manager for agent feedback: #103567\n- Set up Vercel CI: #103433\n- Skip the importModule asset conflict test in Webpack dev: #103526\n\n### Example Changes\n\n- docs: register Testing Library cleanup in Vitest guide setup: #103568\n\n### Misc Changes\n\n- turbopack: create fewer cells per ecmascript analysis: #103542\n- skills(next-bundle-optimizer): use clearer report wording and remove sandbox escape guidance: #103595\n- CI: limit Go build parallelism in concurrent Turbopack test jobs: #103593\n- Turbopack: read the environment once for replacing well-known values: #103316\n- turbopack: warn when debug-only env overrides are set: #103533\n- docs: update usePathname rewrite example to avoid set-state-in-effect: #103573\n- docs: use native resolve.tsconfigPaths in Vitest guide: #103570\n- Identify webpack test failures in canary Slack alerts: #103552\n- Remove redundant Tailwind CSS rename: #103559\n- turbopack: add the chunk groups of a chunk group content to its availability in one task: #103524\n- Turbopack: treat TextDecoder and TextEncoder as pure constructors: #103538\n- turbopack: remove TURBOPACK_TEMP_DISABLE_DUPLICATE_MODULES_CHECK env var: #103532\n- Pin @vercel/og in the image-generation test to avoid minimumReleaseAge install failures: #103537\n- Turbopack: document and test namespace member calls losing `this` with scope hoisting: #102813\n\n### Credits \n\nHuge thanks to @lukesandberg, @wbinnssmith, @timneutkens, @jimmyhmiller, @aurorascharff, and @mischnic for helping!"
+  },
+  {
     "id": 487161324,
     "tag_name": "v16.6.0-canary.25",
     "name": "v16.6.0-canary.25",
