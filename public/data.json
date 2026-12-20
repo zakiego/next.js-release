@@ -1,5 +1,15 @@
 [
   {
+    "id": 489535838,
+    "tag_name": "v16.6.0-canary.27",
+    "name": "v16.6.0-canary.27",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-19T23:39:39Z",
+    "body": "### Core Changes\n\n- Remove legacy git-clone tests from agents-md-e2e.test.js: #103626\n- Fix concurrent read-modify-write race in DevTools config middleware: #103623\n- Use fake timers in adaptive export crash-recovery unit tests: #103625\n- Lower the default image pixel limit to 8,192 x 8,192 and use a quarter of it for AVIF: #103602\n- fix(next/image): reduce chance of image optimizer cache keys collisions: #103600\n\n### Misc Changes\n\n- Move Rust and Turbopack CI jobs to Vercel CI: #103620\n- Fix keep-alive socket, live fetch, and navigation flakes in test suites: #103628\n- Use our static analaysis about binding liveness to optimize re-exports too: #98898\n- Optimize constant ESM import bindings: #98603\n- Turbopack: keep all imports of modules with a direct eval in unused import removal: #103596\n- Turbopack: attribute local bindings read by call-free declarations in unused import removal: #103547\n- Turbopack: track unused imports through non-function top-level declarations: #103546\n- Turbopack: don't treat export specifiers as top-level uses in unused import removal: #103545\n- Turbopack: add execution tests for unused import removal of non-function declarations: #103544\n\n### Credits \n\nHuge thanks to @timneutkens, @bgw, @lukesandberg, and @styfle for helping!"
+  },
+  {
     "id": 488586868,
     "tag_name": "v16.6.0-canary.26",
     "name": "v16.6.0-canary.26",
