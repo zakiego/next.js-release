@@ -1,5 +1,35 @@
 [
   {
+    "id": 493709769,
+    "tag_name": "v16.6.0-canary.32",
+    "name": "v16.6.0-canary.32",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-23T08:09:17Z",
+    "body": "### Core Changes\n\n- feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers: #103590\n- Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer: #103753\n- perf(server): pre-index static assets, static routes, and direct App Route dispatch in router-server: #103708\n\n### Misc Changes\n\n- docs: link Preserving UI state and name useLinkStatus as an alternative: #103756\n\n### Credits \n\nHuge thanks to @andrewimm, @aurorascharff, and @timneutkens for helping!"
+  },
+  {
+    "id": 493504350,
+    "tag_name": "v16.6.0-canary.31",
+    "name": "v16.6.0-canary.31",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-22T21:08:32Z",
+    "body": "### Core Changes\n\n- Clarify prerender debug hints for intercepted routes: #103751\n- perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709\n- Trace dev compilation in both bundlers and flush traces while running: #103455\n- Record OpenTelemetry SDK spans in Request Insights and preserve dev validation traces: #102424\n- Share a sink-neutral Span with Request Insights: #102322\n- Document fixes for reads that suspend inside a Suspense fallback: #103736\n- Turbopack: don't repeat every route's chunk list in the Pages Router _buildManifest.js: #103697\n- Turbopack: don't emit empty client middleware manifest in Pages Router builds: #103687\n- perf(app-route): avoid redundant allocations, ALS frames, and ResponseCache bypass on dynamic requests: #103638\n\n### Misc Changes\n\n- docs: cross-link URL state and pending feedback guidance from navigation references: #103750\n- CI: download pinned vercel/sccache directly and harden Datadog CI: #103627\n- ci: make webpack and non-adapter deploy tests opt-in on manual runs: #103725\n- docs: prevent auth redirects from looping after session revocation: #103582\n\n### Credits \n\nHuge thanks to @aurorascharff, @timneutkens, @wbinnssmith, @sokra, and @icyJoseph for helping!"
+  },
+  {
+    "id": 492837410,
+    "tag_name": "v16.6.0-canary.30",
+    "name": "v16.6.0-canary.30",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-22T13:09:49Z",
+    "body": "### Core Changes\r\n\r\n- perf(server): add buffered sendResponse fast path, use streamToNodeResponse, and lazy-init NextRequest.nextUrl & NextResponse.cookies: #103640\r\n- Enable cross-language LTO for primary native targets: #98001\r\n- Write compact manifests in production builds: #103667\r\n- Fix ReplayableNodeStream per-request memory over-retention: #103642\r\n- Spawn static workers through a fork server with Turbopack: #101586\r\n\r\n### Misc Changes\r\n\r\n- Turbopack: add text/css+isolated content type for pre-scoped CSS: #103692\r\n- test: enable onMiss gate: #103520\r\n- test: add e2e coverage for available chunk groups propagation: #103686\r\n- Turbopack: keep chunk-group memberships of shared entry modules: #103691\r\n- turbopack: reuse per-entry output asset expansion for font manifests: #103612\r\n- turbopack: don't cache resolve as a task of its own: #103643\r\n- turbopack: run resolve_reference inside the calling task: #103636\r\n- Fix LLVM archive checksum verification on macOS arm64 runners: #103685\r\n- Move validate-bundled-docs to Vercel CI: #103597\r\n- Add deploy tests for onMiss functionality: #103675\r\n- test: prepare existing deploy tests for onMiss changes: #103503\r\n- Add onMiss test gate: #103564\r\n- Turbopack: skip RSC proxies already loaded by the RSC entry before deriving their chunk groups: #103674\r\n- Turbopack: resolve next/dynamic client metadata in the client context: #103571\r\n- Split long-running Next.js test suites for file-level parallelism: #103355\r\n- Replace arbitrary waitFor() calls with deterministic checks across test suites: #103637\r\n- review: disallow e2e GC tests in test-public-behavior: #103655\r\n- Move test-firefox-safari and test-switchyard-prod to Vercel CI: #103598\r\n- docs: show where to await params for ISR with Cache Components: #102939\r\n- docs(cache-handler): note that the handler class is constructed once per request: #99637\r\n- Disable native cross-language LTO on macOS to fix canary builds: #103693\r\n- test: fix incorrect onMiss deploy cache assumptions: #103696\r\n\r\n### Credits \r\n\r\nHuge thanks to @sokra, @lukesandberg, @timneutkens, @aurorascharff, @leejpsd, @andrewimm, and @lubieowoce for helping!"
+  },
+  {
     "id": 490497982,
     "tag_name": "v16.6.0-canary.28",
     "name": "v16.6.0-canary.28",
