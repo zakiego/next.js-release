@@ -1,5 +1,25 @@
 [
   {
+    "id": 494989753,
+    "tag_name": "v16.6.0-canary.34",
+    "name": "v16.6.0-canary.34",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-23T18:15:02Z",
+    "body": "### Misc Changes\n\n- Add .verify/environment.json for code review verification: #103754\n- skills(next-performance): mention --json for Request Insights details: #103765\n\n### Credits \n\nHuge thanks to @timneutkens and @wbinnssmith for helping!"
+  },
+  {
+    "id": 494923950,
+    "tag_name": "v16.6.0-canary.33",
+    "name": "v16.6.0-canary.33",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-23T17:25:10Z",
+    "body": "### Core Changes\n\n- Isolate config loading for Request Insights server discovery: #103764\n- Turbopack: add Module Federation remote consumption: #97625\n- test: fix remaining flaky PR test suites: #103772\n- perf(server): memoize RouteModule.prepare lookups, avoid empty rewrite clones, and lazy-init AfterContext: #103639\n- Reuse filesystem route matches and share static response delivery in next start: #103760\n- Speed up Vercel CI tests, tighten cache inputs, and fix passedTestKey: #103729\n- Remove unused precompiled dependencies: #103732\n- Fix nx-handling: pass distDir in router-server App Route fast path: #103759\n- Don't claim fork-server worker kills when sending the signal failed: #103777\n- Resolve installed SWC WASM package before downloading: #103752\n- fix(typescript): stop inserting deprecated esModuleInterop on TypeScript 7+: #103761\n\n### Misc Changes\n\n- turbopack-node: make operations overlap in the process pool test: #103783\n- Clarify localDev access in the MCP package quick start: #103589\n- test: drop route-cache file checks for build-time routes served by the static route index: #103779\n- ci: retry canary runs cancelled by a job timeout: #100059\n\n### Credits \n\nHuge thanks to @wbinnssmith, @sokra, @timneutkens, @Timer, @aurorascharff, @devjiwonchoi, @andrewimm, and @lukesandberg for helping!"
+  },
+  {
     "id": 493709769,
     "tag_name": "v16.6.0-canary.32",
     "name": "v16.6.0-canary.32",
