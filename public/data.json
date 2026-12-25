@@ -1,5 +1,15 @@
 [
   {
+    "id": 496710136,
+    "tag_name": "v16.6.0-canary.35",
+    "name": "v16.6.0-canary.35",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-24T23:44:14Z",
+    "body": "### Core Changes\n\n- refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811\n- Run Switchyard under Go's race detector in CI: #101792\n- Lint Switchyard's Go code in CI: #102266\n- Fix golangci-lint findings in Switchyard's Go code: #103528\n- switchyard: separate picking a handler from forwarding to route.go workers: #103806\n- switchyard: give each part of the Go code its own folder: #103805\n- switchyard: send route.go requests with a body directly: #102115\n- switchyard: send direct route.go requests in apps with a basePath: #102114\n- fix(server): fix edge-case bugs in recent server performance fast paths: #103808\n- perf(server): pre-index immutable App Page .rsc and segment prefetches in router-server: #103795\n- perf(app-route): combine request AsyncLocalStorage, class-based stores, and sync warm execution: #103711\n- perf(server): add lazy Web Response/Request fast paths and coalesced stream delivery: #103710\n- Fix Rspack React 18 builds failing on next/image's named 'use' import: #103800\n- fix(server): keep promoted build seeds on the static-route fast path across restarts: #103794\n\n### Misc Changes\n\n- Turbopack: process the WebAssembly loader as the module: #101182\n- turbo-tasks-backend: don't store empty outdated dependency sets: #103707\n- docs: fix samples that break the React Hooks lint rules: #103853\n- Move React 18 Turbopack tests to nightly releases and fix Webpack default React on canary: #103849\n- Move default-React test-turbopack-dev and test-turbopack-production to Vercel CI: #103802\n- Move test-cache-components-dev and test-cache-components-prod to Vercel CI: #103786\n- [ci] Run one Turbopack dev test shard on a self-hosted ARM runner: #103747\n- turbo-tasks: make State mutations atomic with persistence: #99267\n- turbopack-go: map Go 1.27 diagnostics back to source files: #103778\n- Skip module federation webpack-remote rendering tests on React 18: #103801\n- Add public repository publishing guidance for agents: #103798\n\n### Credits \n\nHuge thanks to @lukesandberg, @timneutkens, @jamiboym, @aurorascharff, @Timer, @andrewimm, and @wbinnssmith for helping!"
+  },
+  {
     "id": 494989753,
     "tag_name": "v16.6.0-canary.34",
     "name": "v16.6.0-canary.34",
