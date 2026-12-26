@@ -1,5 +1,15 @@
 [
   {
+    "id": 497820588,
+    "tag_name": "v16.6.0-canary.36",
+    "name": "v16.6.0-canary.36",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-25T23:46:31Z",
+    "body": "### Core Changes\n\n- docs: explain file-based social image origins: #103881\n- Fix route announcements after browser translation: #103053\n- Stabilize the agentFeedback config option: #102960\n- refactor(server): fold prepareAppRouteFast into prepareImplBody and unify app-route execution: #103812\n\n### Misc Changes\n\n- docs: say when connection() and no-store aren't needed with Cache Components: #103900\n- docs: say that a returned failure is cached in `use cache`: #103880\n- docs: show how to select the Pages Router in create-next-app: #103878\n- docs: clarify concurrent dev and production builds: #103879\n- docs: say that image preload disables lazy loading: #103873\n\n### Credits \n\nHuge thanks to @aurorascharff and @timneutkens for helping!"
+  },
+  {
     "id": 496710136,
     "tag_name": "v16.6.0-canary.35",
     "name": "v16.6.0-canary.35",
