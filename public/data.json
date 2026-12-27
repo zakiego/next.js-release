@@ -1,5 +1,15 @@
 [
   {
+    "id": 498963801,
+    "tag_name": "v16.6.0-canary.37",
+    "name": "v16.6.0-canary.37",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-26T23:44:43Z",
+    "body": "### Misc Changes\n\n- docs: explain how the route announcer affects Playwright tests: #103915\n- docs: add missing imports to auth and webhook examples: #103909\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!"
+  },
+  {
     "id": 497820588,
     "tag_name": "v16.6.0-canary.36",
     "name": "v16.6.0-canary.36",
