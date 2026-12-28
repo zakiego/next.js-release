@@ -1,5 +1,15 @@
 [
   {
+    "id": 500113771,
+    "tag_name": "v16.6.0-canary.38",
+    "name": "v16.6.0-canary.38",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-27T23:53:48Z",
+    "body": "### Core Changes\n\n- Warn in Turbopack when root app/not-found is defined without a root layout: #103886\n- fix(next-codemod): write Yarn resolutions to workspace root package.json: #103891\n- Set cwd and NODE_ENV and fall back safely when next upgrade loads next.config: #103888\n- fix(next-codemod): report clear error when react is aliased via npm:: #103890\n- fix(next-codemod): avoid false warning after ESLint flat-config migration: #103892\n- UTF-8 encode non-Latin-1 segments before btoa in segment-value-encoding: #103889\n- Check Yarn major version in getNpxCommand to avoid invalid yarn dlx on Yarn 1: #103887\n- perf(server): eliminate per-request ALS, path, Vary, revalidation, and tracing overheads on App Routes: #103899\n- perf(next): remove dead weight from published next package (-28.5 MiB): #103904\n\n### Misc Changes\n\n- docs: clarify shared element morphs with Partial Prefetching: #103947\n- CI: speed up Vercel CI and Windows unit tests (88x16 shards, fast switchyard/firefox-safari, 32c bootstrap): #103936\n- test: update webpack --debug-prerender snapshots for client hook abort reasons: #103922\n- CI: cache Chromium test toolchains in Turbo and use EC2 apt mirror: #103921\n\n### Credits \n\nHuge thanks to @timneutkens and @aurorascharff for helping!"
+  },
+  {
     "id": 498963801,
     "tag_name": "v16.6.0-canary.37",
     "name": "v16.6.0-canary.37",
