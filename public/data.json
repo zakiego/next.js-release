@@ -1,5 +1,15 @@
 [
   {
+    "id": 501604108,
+    "tag_name": "v16.6.0-canary.39",
+    "name": "v16.6.0-canary.39",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-28T23:45:25Z",
+    "body": "### Core Changes\n\n- Allow ESM default re-exports in middleware/proxy export validation: #103882\n- fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893\n- Skip colocated test and mock files in Pages Router validator typegen: #103884\n- Do not inject strictNullChecks when tsconfig explicitly sets strict: false: #103885\n- test: fix remaining PR CI flaky tests: #103897\n- Allow supportsResponseStreaming and additional config options in ApiRouteConfig: #103883\n\n### Misc Changes\n\n- CI: temporarily reduce Vercel CI Chromium shards from 88 to 37: #103965\n- test: pause Playwright clock in segment-cache-revalidation and settle router-act: #103958\n- docs: clarify Vitest runtime boundary and link E2E guidance: #103954\n\n### Credits \n\nHuge thanks to @timneutkens and @aurorascharff for helping!"
+  },
+  {
     "id": 500113771,
     "tag_name": "v16.6.0-canary.38",
     "name": "v16.6.0-canary.38",
