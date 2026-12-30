@@ -1,5 +1,15 @@
 [
   {
+    "id": 503161354,
+    "tag_name": "v16.6.0-canary.40",
+    "name": "v16.6.0-canary.40",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-29T23:44:50Z",
+    "body": "### Core Changes\n\n- Run TypeScript 7's native compiler without its Node.js wrapper: #103975\n- perf(turbopack): resolve Next.js client code to next/dist/esm with CJS-compat bridges: #103972\n- Avoid running `tsc --showConfig` before type checking: #95754\n\n### Misc Changes\n\n- perf(polyfill-module): prune polyfills native in modern browser baseline: #103971\n\n### Credits \n\nHuge thanks to @lukesandberg and @timneutkens for helping!"
+  },
+  {
     "id": 501604108,
     "tag_name": "v16.6.0-canary.39",
     "name": "v16.6.0-canary.39",
