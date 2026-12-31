@@ -1,5 +1,15 @@
 [
   {
+    "id": 504636236,
+    "tag_name": "v16.6.0-canary.41",
+    "name": "v16.6.0-canary.41",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-30T23:42:42Z",
+    "body": "### Core Changes\n\n- perf(next): optimize HTML streaming pipeline, inline Flight escaper, and pipeToNodeResponse: #103969\n- perf(server): skip compression on static 304 responses and streamline router-server static dispatch: #104028\n- perf(client): lazy-load server-action-reducer on ACTION_SERVER_ACTION: #104008\n- perf(server): defer compression on small App Routes and optimize static App Route dispatch: #104015\n- perf(client): use named React imports in App Router client runtime: #104007\n\n### Misc Changes\n\n- Turbopack: don't block the module graph on Google font file downloads: #104029\n- Turbopack: trace the server NFTs while chunking endpoints: #104030\n- test: temporarily skip e2e tests to unblock CI: #104018\n- chore(ci): revoke Turborepo cache tokens after jobs: #104013\n\n### Credits \n\nHuge thanks to @lukesandberg, @timneutkens, and @andresriancho for helping!"
+  },
+  {
     "id": 503161354,
     "tag_name": "v16.6.0-canary.40",
     "name": "v16.6.0-canary.40",
