@@ -1,5 +1,15 @@
 [
   {
+    "id": 505926187,
+    "tag_name": "v16.6.0-canary.42",
+    "name": "v16.6.0-canary.42",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-31T23:44:11Z",
+    "body": "### Core Changes\n\n- Fix webpack federation fixture with React 18: #103797\n- Fix classic Turbopack Module Federation compatibility: #103814\n\n### Misc Changes\n\n- turbo-persistence: fix misaligned thread-local LZ4 table on macOS: #104039\n- turbo-persistence: write the SST files of a commit in parallel: #104031\n\n### Credits \n\nHuge thanks to @sokra and @lukesandberg for helping!"
+  },
+  {
     "id": 504636236,
     "tag_name": "v16.6.0-canary.41",
     "name": "v16.6.0-canary.41",
