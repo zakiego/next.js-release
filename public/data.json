@@ -1,5 +1,15 @@
 [
   {
+    "id": 507013113,
+    "tag_name": "v16.6.0-canary.43",
+    "name": "v16.6.0-canary.43",
+    "html_url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2027-01-01T23:43:48Z",
+    "body": "### Misc Changes\n\n- build(next-swc): deduplicate browserslist/wasmparser and size-optimize cold crates: #103932\n\n### Credits \n\nHuge thanks to @timneutkens for helping!"
+  },
+  {
     "id": 505926187,
     "tag_name": "v16.6.0-canary.42",
     "name": "v16.6.0-canary.42",
